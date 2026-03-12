@@ -99,7 +99,6 @@ app = ApplicationBuilder().token(TOKEN).build()
 app.add_handler(CommandHandler("start", start))
 app.add_handler(CommandHandler("stats", stats))
 app.add_handler(MessageHandler(filters.TEXT, handle_message))
-
 print("Бот запущено")
 
 app.run_polling()
